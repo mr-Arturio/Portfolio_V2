@@ -20,13 +20,13 @@ export const projectsData: Project[] = [
     liveDemoLink: "https://github.com/mr-Arturio/time-travel-phone",
   },
   {
-    imageSrc: "/assets/decompDash.png",
-    altText: "Decomp Dash  app",
-    title: "Decomp Dash ",
+    imageSrc: "/assets/SortQuest3.png",
+    altText: "SortQuest  app",
+    title: "SortQuest ",
     description:
       "Gamified recycling with streaks, badges, and leaderboards.",
-    githubLink: "https://github.com/mr-Arturio/decomp-dash",
-    liveDemoLink: "https://decomp-dash.vercel.app/",
+    githubLink: "https://github.com/mr-Arturio/SortQuest",
+    liveDemoLink: "https://sort-quest.vercel.app/dashboard",
   },
   {
     imageSrc: "/assets/DreamTales.png",
@@ -69,7 +69,7 @@ export const projectsData: Project[] = [
     altText: "EcoFuture web page project",
     title: "EcoFuture",
     description:
-      "Website for Paper Cup Manufacture",
+      "WordPress Website for Paper Cup Manufacture",
     githubLink: "",
     liveDemoLink: "https://www.ecofuture.com.ua/",
   },
