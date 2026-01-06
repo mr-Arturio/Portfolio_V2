@@ -20,7 +20,7 @@ export const projectsData: Project[] = [
     liveDemoLink: "https://github.com/mr-Arturio/time-travel-phone",
   },
   {
-    imageSrc: "/assets/SortQuest3.png",
+    imageSrc: "/assets/SOrtQuest3.png",
     altText: "SortQuest  app",
     title: "SortQuest ",
     description:
@@ -84,3 +84,4 @@ export const projectsData: Project[] = [
   },
 
 ];
+
