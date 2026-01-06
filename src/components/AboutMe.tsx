@@ -36,7 +36,7 @@ const AboutMe = ({ theme }: ThemeProps) => {
               />
               <h3>Experience</h3>
               <p>
-                3 years <br /> Web Development
+                4 years <br /> Web Development
               </p>
             </div>
             <div className="details-container">

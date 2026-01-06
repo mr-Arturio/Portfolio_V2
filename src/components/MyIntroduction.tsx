@@ -3,7 +3,7 @@ import { ThemeProps, ColorScheme } from "@/types/theme";
 
 const MyIntroduction = ({ theme }: ThemeProps) => {
   const handleDownloadCV = () => {
-    window.open("/assets/Artur-Tereshchenko-Resume..pdf", "_blank");
+    window.open("/assets/Artur-Tereshchenko-Resume-2026.pdf", "_blank");
   };
 
   const handleContactScroll = () => {
