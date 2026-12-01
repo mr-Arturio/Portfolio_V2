@@ -13,9 +13,14 @@ const backEndItems: StackItem[] = [
     label: "PostgreSQL",
   },
   {
-    src: "/assets/Stack/mongodb-original.svg",
-    alt: "MongoDB",
-    label: "MongoDB",
+    src: "/assets/Stack/prisma.svg",
+    alt: "Prisma",
+    label: "Prisma",
+  },
+  {
+    src: "/assets/supabase-icon.svg",
+    alt: "Supabase",
+    label: "Supabase",
   },
   {
     src: "/assets/Stack/nodejs-icon.svg",

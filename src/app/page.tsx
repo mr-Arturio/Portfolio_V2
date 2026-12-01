@@ -13,27 +13,39 @@ import ParticlesCanvas from "@/components/ParticlesCanvas";
 
 import { ColorScheme } from "@/types/theme";
 
+function syncTheme(next: ColorScheme) {
+  const dark = next === ColorScheme.Dark;
+  const root = document.documentElement;
+  if (dark) {
+    root.setAttribute("theme", "dark");
+    document.body.setAttribute("theme", "dark");
+  } else {
+    root.removeAttribute("theme");
+    document.body.removeAttribute("theme");
+  }
+  const color = dark ? "#212121" : "#ffffff";
+  document.querySelectorAll('meta[name="theme-color"]').forEach((node) => {
+    node.setAttribute("content", color);
+  });
+}
+
 export default function HomePage() {
   const [theme, setTheme] = useState<ColorScheme>(ColorScheme.Light);
 
   useEffect(() => {
-    const savedTheme = localStorage.getItem("theme") as ColorScheme | null;
-    if (savedTheme === ColorScheme.Dark) {
-      setTheme(ColorScheme.Dark);
-      document.body.setAttribute("theme", "dark");
-    }
+    const savedTheme = localStorage.getItem("theme");
+    const next =
+      savedTheme === ColorScheme.Dark ? ColorScheme.Dark : ColorScheme.Light;
+    setTheme(next);
+    syncTheme(next);
   }, []);
 
   const toggleTheme = () => {
-    if (theme === ColorScheme.Dark) {
-      setTheme(ColorScheme.Light);
-      localStorage.setItem("theme", ColorScheme.Light);
-      document.body.removeAttribute("theme");
-    } else {
-      setTheme(ColorScheme.Dark);
-      localStorage.setItem("theme", ColorScheme.Dark);
-      document.body.setAttribute("theme", "dark");
-    }
+    const next =
+      theme === ColorScheme.Dark ? ColorScheme.Light : ColorScheme.Dark;
+    setTheme(next);
+    localStorage.setItem("theme", next);
+    syncTheme(next);
   };
 
   return (

@@ -33,6 +33,12 @@ const frontEndItems: StackItem[] = [
     label: "React",
   },
   {
+    src: "/assets/Stack/react-native-app-icon.svg",
+    srcDark: "/assets/Stack/react-native-app-icon-dark.svg",
+    alt: "React Native",
+    label: "React Native",
+  },
+  {
     src: "/assets/Stack/nextjs.svg",
     srcDark: "/assets/Stack/next-js-icon-logo-EE302D5DBD-seeklogo.com.png",
     alt: "Next.js",

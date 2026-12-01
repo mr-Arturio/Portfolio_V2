@@ -2,20 +2,14 @@ import Image from "next/image";
 import { ThemeProps, ColorScheme } from "@/types/theme";
 
 const MyIntroduction = ({ theme }: ThemeProps) => {
-  const handleDownloadCV = () => {
-    window.open("/assets/Artur-Tereshchenko-Resume-2026.pdf", "_blank");
-  };
-
-  const handleContactScroll = () => {
-    window.location.href = "#contact";
-  };
+  const dark = theme === ColorScheme.Dark;
 
   return (
     <section id="profile">
       <div className="section__pic-container">
         <Image
           src={
-            theme === ColorScheme.Dark
+            dark
               ? "/assets/MySchemaPhoto.png"
               : "/assets/IMG_20230114_232740_181.jpg"
           }
@@ -23,6 +17,7 @@ const MyIntroduction = ({ theme }: ThemeProps) => {
           height={420}
           className="profile_pic"
           alt="Artur T profile picture"
+          priority
         />
       </div>
       <div className="section__text">
@@ -30,43 +25,50 @@ const MyIntroduction = ({ theme }: ThemeProps) => {
         <h1 className="title">Artur Tereshchenko</h1>
         <p className="section__text__p2">Full Stack Web Developer</p>
         <div className="btn-container">
-          <button className="btn btn-color-2" onClick={handleDownloadCV}>
+          <a
+            className="btn btn-color-2"
+            href="/assets/Artur_Tereshchenko_Resume_2026.pdf"
+            download="Artur_Tereshchenko_Resume_2026.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Download CV
-          </button>
-          <button className="btn btn-color-2" onClick={handleContactScroll}>
+          </a>
+          <a className="btn btn-color-2" href="#contact">
             Contact Info
-          </button>
+          </a>
         </div>
         <div id="socials-container">
-          <Image
-            src={
-              theme === ColorScheme.Dark
-                ? "/assets/linkedin_dark.png"
-                : "/assets/linkedin.png"
-            }
-            width={32}
-            height={32}
-            alt="My LinkedIn profile"
-            className="icon linkedin-icon icon-hover"
-            onClick={() =>
-              (window.location.href =
-                "https://www.linkedin.com/in/artur-tereshchenko-968934199/")
-            }
-          />
-          <Image
-            src={
-              theme === ColorScheme.Dark
-                ? "/assets/github_dark.png"
-                : "/assets/github.png"
-            }
-            width={32}
-            height={32}
-            alt="My Github profile"
-            className="icon icon-hover"
-            onClick={() =>
-              (window.location.href = "https://github.com/mr-Arturio")
-            }
-          />
+          <a
+            className="icon-button"
+            href="https://www.linkedin.com/in/artur-tereshchenko-968934199/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn profile"
+          >
+            <Image
+              src={dark ? "/assets/linkedin_dark.png" : "/assets/linkedin.png"}
+              width={32}
+              height={32}
+              alt=""
+              className="icon"
+            />
+          </a>
+          <a
+            className="icon-button"
+            href="https://github.com/mr-Arturio"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+          >
+            <Image
+              src={dark ? "/assets/github_dark.png" : "/assets/github.png"}
+              width={32}
+              height={32}
+              alt=""
+              className="icon"
+            />
+          </a>
         </div>
       </div>
     </section>

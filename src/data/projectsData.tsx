@@ -46,15 +46,15 @@ export const projectsData: Project[] = [
     githubLink: "https://github.com/mr-Arturio/BlogAIStudio",
     liveDemoLink: "https://github.com/mr-Arturio/BlogAIStudio",
   },
-  {
-    imageSrc: "/assets/weatherApp.png",
-    altText: "Wheather Application",
-    title: "WheatherApp",
-    description:
-      "An intuitive weather app allowing users to search for forecasts by city, utilize their current location, and access both current day and 7-day weather forecasts.",
-    githubLink: "https://github.com/mr-Arturio/Weather_App",
-    liveDemoLink: "https://weather-app-liard-ten.vercel.app/",
-  },
+  // {
+  //   imageSrc: "/assets/weatherApp.png",
+  //   altText: "Wheather Application",
+  //   title: "WheatherApp",
+  //   description:
+  //     "An intuitive weather app allowing users to search for forecasts by city, utilize their current location, and access both current day and 7-day weather forecasts.",
+  //   githubLink: "https://github.com/mr-Arturio/Weather_App",
+  //   liveDemoLink: "https://weather-app-liard-ten.vercel.app/",
+  // },
   // {
   //   imageSrc: "/assets/Scheduler1.png",
   //   altText: "Project 5",
@@ -73,15 +73,15 @@ export const projectsData: Project[] = [
     githubLink: "",
     liveDemoLink: "https://www.ecofuture.com.ua/",
   },
-  {
-    imageSrc: "/assets/Slider.png",
-    altText: "Project 7",
-    title: "Slider Calculator",
-    description:
-      "Custom range slider widget for a WordPress website.",
-    githubLink: "https://github.com/mr-Arturio/Slider_Calculator",
-    liveDemoLink: "https://slider-calculator-jraf.vercel.app/",
-  },
+  // {
+  //   imageSrc: "/assets/Slider.png",
+  //   altText: "Project 7",
+  //   title: "Slider Calculator",
+  //   description:
+  //     "Custom range slider widget for a WordPress website.",
+  //   githubLink: "https://github.com/mr-Arturio/Slider_Calculator",
+  //   liveDemoLink: "https://slider-calculator-jraf.vercel.app/",
+  // },
 
 ];
 
