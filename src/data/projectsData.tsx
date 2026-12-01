@@ -2,11 +2,19 @@ import { Project } from "@/types/project";
 
 export const projectsData: Project[] = [
   {
+    imageSrc: "/assets/Decon-Track.png",
+    altText: "Decon-Track app",
+    title: "Decon-Track",
+    description:
+      "Lead developer of Decon-Track, a platform that helps fire departments track on-scene firefighter exposure and document decontamination.",
+    liveDemoLink: "https://www.decon-track.com/",
+  },
+  {
     imageSrc: "/assets/IPF.jpg",
     altText: "The Incredible Playgroup Finder app",
     title: "The Incredible Playgroup Finder",
     description:
-      "A bilingual, non-profit web app that helps Ottawa parents find local playgroup events.",
+      "An open-source, bilingual, non-profit web app that helps Ottawa parents find local playgroup events.",
     githubLink: "https://github.com/mr-Arturio/Incredible_Playgroup_Finder",
     liveDemoLink: "https://www.incredibleplaygroupfinder.ca/en",
   },
@@ -64,15 +72,6 @@ export const projectsData: Project[] = [
   //   githubLink: "https://github.com/mr-Arturio/scheduler",
   //   liveDemoLink: "https://github.com/mr-Arturio/scheduler",
   // },
-  {
-    imageSrc: "/assets/EcoFuture_Updated.png",
-    altText: "EcoFuture web page project",
-    title: "EcoFuture",
-    description:
-      "WordPress Website for Paper Cup Manufacture",
-    githubLink: "",
-    liveDemoLink: "https://www.ecofuture.com.ua/",
-  },
   // {
   //   imageSrc: "/assets/Slider.png",
   //   altText: "Project 7",
