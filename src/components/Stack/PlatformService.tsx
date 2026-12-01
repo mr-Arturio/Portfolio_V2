@@ -13,16 +13,16 @@ const platformItems: StackItem[] = [
     label: "Google Cloud",
   },
   {
+    src: "/assets/Stack/aws-icon.svg",
+    srcDark: "/assets/Stack/aws-icon-dark.svg",
+    alt: "AWS",
+    label: "AWS",
+  },
+  {
     src: "/assets/Stack/github.png",
     srcDark: "/assets/Stack/github_dark.png",
     alt: "Git",
     label: "Git",
-  },
-  {
-    src: "/assets/Stack/openai.svg",
-    srcDark: "/assets/Stack/icons8-chatgpt.svg",
-    alt: "OpenAI",
-    label: "OpenAI",
   },
   {
     src: "/assets/Stack/vercel.svg",

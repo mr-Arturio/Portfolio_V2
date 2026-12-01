@@ -25,7 +25,13 @@ const Footer = () => {
           </ul>
         </div>
       </nav>
-      <p className="rights">Copyright &#169; 2023 Artur T. All Rights Reserved.</p>
+      <p className="rights">Copyright &#169; 2026 Artur T. All Rights Reserved.</p>
+      <p className="rights icon-credit">
+        Icons from{" "}
+        <a href="https://uxwing.com/" target="_blank" rel="noreferrer">
+          UXWing
+        </a>
+      </p>
     </footer>
   );
 };

@@ -3,6 +3,7 @@ import { ThemeProps } from "@/types/theme";
 import FrontEndStack from "./FrontEndStack";
 import BackEndStack from "./BackEndStack";
 import PlatformService from "./PlatformService";
+import AiToolsStack from "./AiToolsStack";
 
 const Stack = ({ theme }: ThemeProps) => {
   return (
@@ -14,6 +15,7 @@ const Stack = ({ theme }: ThemeProps) => {
           <FrontEndStack theme={theme} />
           <BackEndStack theme={theme} />
           <PlatformService theme={theme} />
+          <AiToolsStack theme={theme} />
         </div>
       </div>
     </section>

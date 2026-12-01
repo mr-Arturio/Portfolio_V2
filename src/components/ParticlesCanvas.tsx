@@ -19,9 +19,7 @@ export default function ParticlesCanvas() {
 
     script.onload = () => {
       if (window.particlesJS) {
-        window.particlesJS.load("particles-js", "/particles.json", () => {
-          console.log("Particles.js config loaded");
-        });
+        window.particlesJS.load("particles-js", "/particles.json");
       }
     };
 

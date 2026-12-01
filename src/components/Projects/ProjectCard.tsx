@@ -22,23 +22,26 @@ export default function ProjectCard({
       </div>
       <h2 className="experience-sub-title project-title">{title}</h2>
       <p className="project-description">{description}</p>
-      <br />
       <div className="btn-container">
         {githubLink && (
-          <button
+          <a
             className="btn btn-color-2 project-btn"
-            onClick={() => window.open(githubLink, "_blank")}
+            href={githubLink}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Github
-          </button>
+          </a>
         )}
         {liveDemoLink && (
-          <button
+          <a
             className="btn btn-color-2 project-btn"
-            onClick={() => window.open(liveDemoLink, "_blank")}
+            href={liveDemoLink}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Live Demo
-          </button>
+          </a>
         )}
       </div>
     </div>

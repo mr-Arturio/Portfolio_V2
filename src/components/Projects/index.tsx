@@ -7,7 +7,7 @@ export default function Projects() {
       <p className="section__text__p1">Browse My Recent</p>
       <h1 className="title">Projects</h1>
       <div className="experience-details-container">
-        <div className="about-containers">
+        <div className="about-containers projects-grid">
           {projectsData.map((project, index) => (
             <ProjectCard
               key={index}
